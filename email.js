@@ -18,33 +18,33 @@ emailjs.init({
 const questions = [
     {
         question: "မမ မောင်မောင့်ကိုစိတ်မဆိုးနဲ့တော့နော် 🥺",
-        positive: "မစိတ်ဆိုးတော့ဘူး ❤️",
+        positive: "မစိတ်ဆိုးတော့ဘူး 💕",
         negative: "စိတ်ဆိုးတယ် 😤",
-        sticker: "https://media.tenor.com/8F4x9M4fK0AAAAAi/cute-cat.gif"
+        sticker: "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcnhzMGU1dXphYjI2NWE2OXQ3a3BmcThhcDRwcDJzOHQwdXBiZjRnOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/momVYAcL5lIdKBbyrl/giphy.gif"
     },
     {
-        question: "မောင်မောင့်ကိုခွင့်လွှတ်ပေးမယ်မလား😛",
-        positive: "ခွင့်လွှတ်ပေးမယ် 💕",
-        negative: "မခွင့်လွှတ်ဘူး 😤",
-        sticker: "https://media.tenor.com/8F4x9M4fK0AAAAAi/cute-cat.gif"
+        question: "မောင်မောင့်ကိုခွင့်လွှတ်ပေးမယ်မလား🥹",
+        positive: "ခွင့်လွှတ်ပေးမယ် 💕",
+        negative: "မခွင့်လွှတ်ဘူး 😤",
+        sticker: "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcnhzMGU1dXphYjI2NWE2OXQ3a3BmcThhcDRwcDJzOHQwdXBiZjRnOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/A0Zt7yuDULiy4ofmVD/giphy.gif"
     },
     {
-        question: "နောက်ခါမဖြစ်စေရဘူးလေ ယုံပေးနော်မမ😭 🥹",
-        positive: "ယုံပေးမယ် ❤️",
+        question: "နောက်ခါမဖြစ်စေရဘူးလေ ယုံပေးနော်မမ 🥺",
+        positive: "ယုံပေးမယ် 💕",
         negative: "မယုံဘူး 😤",
-        sticker: "https://media.tenor.com/8F4x9M4fK0AAAAAi/cute-cat.gif"
+        sticker: "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcnhzMGU1dXphYjI2NWE2OXQ3a3BmcThhcDRwcDJzOHQwdXBiZjRnOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/93mS3A87wfmOySC29W/giphy.gif"
     },
     {
-        question: "မောင့်ကိုအာဘွားပေး😛",
-        positive: "အာဘွားပါရှင့်😚",
-        negative: "ပေးစရာလား",
-        sticker: "https://media.tenor.com/8F4x9M4fK0AAAAAi/cute-cat.gif"
+        question: "မောင့်ကိုအာဘွားပေး🥹",
+        positive: "အာဘွားပါရှင့် 💋",
+        negative: "ပေးစရာလား 😤",
+        sticker: "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcnhzMGU1dXphYjI2NWE2OXQ3a3BmcThhcDRwcDJzOHQwdXBiZjRnOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gSQp32H82WETR5EFO6/giphy.gif"
     },
     {
-        question: "နောက်ဆုံးတစ်ခု... မောင့်ကိုပြန်ချစ်မလား ❤️",
-        positive: "အရမ်းချစ်တယ် ❤️",
+        question: "နောက်ဆုံးတစ်ခု... မောင့်ကိုပြန်ချစ်မလား 💕",
+        positive: "အရမ်းချစ်တယ် 💕",
         negative: "မချစ်ဘူး 😤",
-        sticker: "https://media.tenor.com/8F4x9M4fK0AAAAAi/cute-cat.gif"
+        sticker: "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcnhzMGU1dXphYjI2NWE2OXQ3a3BmcThhcDRwcDJzOHQwdXBiZjRnOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vFKqnCdLPNOKc/giphy.gif"
     }
 ];
 
