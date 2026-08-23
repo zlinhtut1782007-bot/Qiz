@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Mobile settings -->
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    >
+
+    <title>One Little Question 💕</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- EmailJS -->
+    <script
+        type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-hearts"></div>
+
+    <!-- =========================
+         START SCREEN
+    ========================== -->
+    <section id="startScreen" class="screen active">
+
+        <div class="card start-card">
+
+            <div class="big-heart">💗</div>
+
+            <h1>Hey You </h1>
+
+            <p class="start-text">
+                I have a few little questions<br>
+                for you...
+            </p>
+
+            <p class="small-text">
+                Please answer honestly 
+            </p>
+
+            <button id="startBtn" class="main-btn">
+                Let's Start 
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         QUIZ SCREEN
+    ========================== -->
+    <section id="quizScreen" class="screen">
+
+        <div class="card quiz-card">
+
+            <!-- Progress -->
+            <div class="progress-area">
+
+                <div class="progress-text">
+                    Question <span id="currentQuestion">1</span> of 5
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+            </div>
+
+
+            <!-- Question -->
+            <h2 id="questionText">
+                Question goes here
+            </h2>
+
+
+            <!-- Sticker -->
+            <div class="sticker-container">
+
+                <img
+                    id="stickerImage"
+                    src="https://media.tenor.com/8F4x9M4fK0AAAAAi/cute-cat.gif"
+                    alt="Cute Sticker"
+                >
+
+            </div>
+
+
+            <!-- Buttons -->
+            <div class="answer-area">
+
+                <!-- Positive -->
+                <button
+                    id="positiveBtn"
+                    class="answer-btn positive-btn">
+                    ❤️ Yes
+                </button>
+
+                <!-- Negative -->
+                <button
+                    id="negativeBtn"
+                    class="answer-btn negative-btn">
+                    😤 No
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FINAL SCREEN
+    ========================== -->
+    <section id="finalScreen" class="screen">
+
+        <div class="card final-card">
+
+            <div class="final-sticker">
+                💕
+            </div>
+
+            <h1>Thank You </h1>
+
+            <p>
+                I knew you would choose<br>
+                the right answers.
+            </p>
+
+            <div class="love-message">
+                You mean a lot to me. 
+                <br>
+                Don't be angry anymore, okay? 
+            </div>
+
+            <div id="emailStatus" class="email-status">
+                Sending your answers... 
+            </div>
+
+            <button
+                id="restartBtn"
+                class="main-btn">
+                Again?
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- JS script link -->
+    <script src="email.js"></script>
+
+</body>
+</html>
